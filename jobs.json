@@ -81,24 +81,6 @@
         "last_date": ""
     },
     {
-        "title": "AEES 254 PGT, TGT, PRT & Other Online Form 2026",
-        "apply_link": "https://www.freejobalert.com/articles/aees-teaching-recruitment-2026-3075950",
-        "qualification": "10th",
-        "salary": "₹47600",
-        "age_limit": "",
-        "vacancy": "254",
-        "last_date": ""
-    },
-    {
-        "title": "Bank of Baroda 837 Professionals Online Form 2026",
-        "apply_link": "https://www.freejobalert.com/articles/bob-recruitment-2026-senior-relationship-manager-3078340",
-        "qualification": "10th",
-        "salary": "",
-        "age_limit": "24-50",
-        "vacancy": "837",
-        "last_date": ""
-    },
-    {
         "title": "NLC India 143 GET Online Form 2026",
         "apply_link": "https://www.freejobalert.com/articles/nlc-india-get-recruitment-2026-3078755",
         "qualification": "10th",
@@ -106,6 +88,24 @@
         "age_limit": "",
         "vacancy": "143",
         "last_date": ""
+    },
+    {
+        "title": "IOCL Apprentice Online Form 2026 (500 Vacancy)",
+        "apply_link": "https://www.freejobalert.com/articles/iocl-apprentice-recruitment-2026-3079245",
+        "qualification": "10th",
+        "salary": "",
+        "age_limit": "18-24",
+        "vacancy": "500",
+        "last_date": ""
+    },
+    {
+        "title": "DVC Executive Trainee Online Form 2026 (108 Vacancy)",
+        "apply_link": "https://www.freejobalert.com/articles/dvc-recruitment-2026-executive-trainee-3079288",
+        "qualification": "10th",
+        "salary": "",
+        "age_limit": "",
+        "vacancy": "108",
+        "last_date": "06/12/2026"
     },
     {
         "title": "Gujarat Police 13,152 Various Posts Online Form 2026",
@@ -268,5 +268,14 @@
         "age_limit": "",
         "vacancy": "44",
         "last_date": "39/1/2019"
+    },
+    {
+        "title": "Bank of Baroda 837 Professionals Online Form 2026",
+        "apply_link": "https://www.freejobalert.com/articles/bob-recruitment-2026-senior-relationship-manager-3078340",
+        "qualification": "10th",
+        "salary": "",
+        "age_limit": "24-50",
+        "vacancy": "837",
+        "last_date": ""
     }
 ]
