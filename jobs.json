@@ -1,7 +1,7 @@
 [
     {
-        "title": "Recruitment Calendar",
-        "apply_link": "https://opsc.gov.in/Pages/View_Content.aspx?id=N5n/48rKoj1sNGZtqat51w==",
+        "title": "Apply Online",
+        "apply_link": "https://ossc.gov.in/Pages/Post_detail_information.aspx",
         "qualification": "iti",
         "salary": "",
         "age_limit": "",
@@ -9,13 +9,31 @@
         "last_date": ""
     },
     {
-        "title": "Anganwadi Recruitment",
-        "apply_link": "https://www.freejobalert.com/anganwadi-recruitment/",
-        "qualification": "10th",
+        "title": "Recruitment Calendar",
+        "apply_link": "https://ossc.gov.in/Pages/View_Content.aspx?id=N5n/48rKoj1sNGZtqat51w==",
+        "qualification": "iti",
         "salary": "",
         "age_limit": "",
-        "vacancy": "2026",
-        "last_date": "05/11/2026"
+        "vacancy": "",
+        "last_date": ""
+    },
+    {
+        "title": "RECRUITMENT",
+        "apply_link": "https://osssc.gov.in",
+        "qualification": "iti",
+        "salary": "",
+        "age_limit": "",
+        "vacancy": "",
+        "last_date": ""
+    },
+    {
+        "title": "Recruitment Calendar",
+        "apply_link": "https://opsc.gov.in/Pages/View_Content.aspx?id=N5n/48rKoj1sNGZtqat51w==",
+        "qualification": "iti",
+        "salary": "",
+        "age_limit": "",
+        "vacancy": "",
+        "last_date": ""
     },
     {
         "title": "BHEL 415 Engineer and Supervisor Trainee Online Form 2026",
@@ -63,30 +81,12 @@
         "last_date": ""
     },
     {
-        "title": "IOCL Eastern Region Apprentice Online Form 2026 (409 Vacancy)",
-        "apply_link": "https://www.freejobalert.com/articles/iocl-eastern-region-apprentice-recruitment-2026-3080655",
-        "qualification": "10th",
-        "salary": "",
-        "age_limit": "18-24",
-        "vacancy": "409",
-        "last_date": ""
-    },
-    {
-        "title": "NLC India Executive Posts Online Form 2026 (145 Vacancy)",
-        "apply_link": "https://www.freejobalert.com/articles/nlc-india-executive-recruitment-2026-3081657",
+        "title": "RRB 191 Isolated Categories Online Form 2026",
+        "apply_link": "https://www.freejobalert.com/articles/rrb-isolated-categories-recruitment-2026-cen-09-2026-apply-online-for-195-posts-3074732",
         "qualification": "10th",
         "salary": "",
         "age_limit": "",
-        "vacancy": "145",
-        "last_date": "22/12/2026"
-    },
-    {
-        "title": "WCL Clerk, Jr DEO & More Online Form 2026 (514 Vacancy)",
-        "apply_link": "https://www.freejobalert.com/articles/wcl-recruitment-2026-clerk-jr-data-entry-operator-t-s-3081692",
-        "qualification": "10th",
-        "salary": "",
-        "age_limit": "",
-        "vacancy": "514",
+        "vacancy": "191",
         "last_date": ""
     },
     {
@@ -144,13 +144,22 @@
         "last_date": ""
     },
     {
-        "title": "CISF 1124 Constable Apply Online",
-        "apply_link": "https://www.freejobalert.com/cisf-constable-driver-2025/1138815/",
+        "title": "ITPO 46 Various Posts Online Form 2026",
+        "apply_link": "https://www.freejobalert.com/articles/itpo-recruitment-2026-apply-online-for-46-junior-steno-assistant-and-more-posts-3074441",
         "qualification": "10th",
         "salary": "",
         "age_limit": "",
-        "vacancy": "1124",
-        "last_date": "13/11/0010"
+        "vacancy": "46",
+        "last_date": "39/1/2019"
+    },
+    {
+        "title": "SBI Rajbhasha Adhikari Online Form 2026 (21 Vacancy)",
+        "apply_link": "https://www.freejobalert.com/articles/sbi-rajbhasha-adhikari-recruitment-2026-3085826",
+        "qualification": "10th",
+        "salary": "",
+        "age_limit": "23-32",
+        "vacancy": "21",
+        "last_date": ""
     },
     {
         "title": "RCF Various Posts Online Form 2026 (81 Vacancy)",
@@ -241,5 +250,23 @@
         "age_limit": "",
         "vacancy": "35",
         "last_date": ""
+    },
+    {
+        "title": "NHPC Trainee Engineer and Officer Online Form 2026 (47 Vacancy)",
+        "apply_link": "https://www.freejobalert.com/articles/nhpc-trainee-engineer-and-officer-recruitment-2026-3084355",
+        "qualification": "10th",
+        "salary": "",
+        "age_limit": "",
+        "vacancy": "47",
+        "last_date": "39/1/2019"
+    },
+    {
+        "title": "NHPC Trainee Officer Online Form 2026 (44 Vacancy)",
+        "apply_link": "https://www.freejobalert.com/articles/nhpc-trainee-officer-recruitment-2026-3084348",
+        "qualification": "10th",
+        "salary": "₹50000",
+        "age_limit": "",
+        "vacancy": "44",
+        "last_date": "39/1/2019"
     }
 ]
