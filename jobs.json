@@ -1,5 +1,23 @@
 [
     {
+        "title": "Apply Online",
+        "apply_link": "https://ossc.gov.in/Pages/Post_detail_information.aspx",
+        "qualification": "iti",
+        "salary": "",
+        "age_limit": "",
+        "vacancy": "",
+        "last_date": ""
+    },
+    {
+        "title": "Recruitment Calendar",
+        "apply_link": "https://ossc.gov.in/Pages/View_Content.aspx?id=N5n/48rKoj1sNGZtqat51w==",
+        "qualification": "iti",
+        "salary": "",
+        "age_limit": "",
+        "vacancy": "",
+        "last_date": ""
+    },
+    {
         "title": "Recruitment Calendar",
         "apply_link": "https://opsc.gov.in/Pages/View_Content.aspx?id=N5n/48rKoj1sNGZtqat51w==",
         "qualification": "iti",
@@ -123,7 +141,7 @@
         "salary": "",
         "age_limit": "25-45",
         "vacancy": "171",
-        "last_date": ""
+        "last_date": "9/21/2006"
     },
     {
         "title": "10TH (22,180 posts)",
@@ -249,15 +267,6 @@
         "salary": "",
         "age_limit": "",
         "vacancy": "2026",
-        "last_date": ""
-    },
-    {
-        "title": "IOCL Apprentice Online Form 2026 (500 Vacancy)",
-        "apply_link": "https://www.freejobalert.com/articles/iocl-apprentice-recruitment-2026-3079245",
-        "qualification": "10th",
-        "salary": "",
-        "age_limit": "18-24",
-        "vacancy": "500",
         "last_date": ""
     }
 ]
