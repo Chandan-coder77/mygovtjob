@@ -1,23 +1,5 @@
 [
     {
-        "title": "Apply Online",
-        "apply_link": "https://ossc.gov.in/Pages/Post_detail_information.aspx",
-        "qualification": "iti",
-        "salary": "",
-        "age_limit": "",
-        "vacancy": "",
-        "last_date": ""
-    },
-    {
-        "title": "Recruitment Calendar",
-        "apply_link": "https://ossc.gov.in/Pages/View_Content.aspx?id=N5n/48rKoj1sNGZtqat51w==",
-        "qualification": "iti",
-        "salary": "",
-        "age_limit": "",
-        "vacancy": "",
-        "last_date": ""
-    },
-    {
         "title": "Recruitment Calendar",
         "apply_link": "https://opsc.gov.in/Pages/View_Content.aspx?id=N5n/48rKoj1sNGZtqat51w==",
         "qualification": "iti",
@@ -27,7 +9,7 @@
         "last_date": ""
     },
     {
-        "title": "788Closing this week18,438 posts",
+        "title": "789Closing this week18,439 posts",
         "apply_link": "https://www.freejobalert.com/last-date-reminder/",
         "qualification": "10th",
         "salary": "",
@@ -162,19 +144,19 @@
         "last_date": "04/12/2026"
     },
     {
-        "title": "12TH (33,365 posts)",
+        "title": "12TH (33,518 posts)",
         "apply_link": "https://www.freejobalert.com/search-jobs/12th-pass-government-jobs/",
         "qualification": "10th",
-        "salary": "",
-        "age_limit": "",
+        "salary": "₹20000",
+        "age_limit": "18-35",
         "vacancy": "2026",
         "last_date": "03/12/2026"
     },
     {
-        "title": "Diploma (19,868 posts)",
+        "title": "Diploma (19,872 posts)",
         "apply_link": "https://www.freejobalert.com/search-jobs/diploma-government-jobs/",
         "qualification": "10th",
-        "salary": "₹45000",
+        "salary": "₹20000",
         "age_limit": "",
         "vacancy": "2026",
         "last_date": "04/12/2026"
@@ -189,10 +171,10 @@
         "last_date": "02/12/2026"
     },
     {
-        "title": "B.Tech/B.E (15,182 posts)",
+        "title": "B.Tech/B.E (15,183 posts)",
         "apply_link": "https://www.freejobalert.com/search-jobs/btech-be-government-jobs/",
         "qualification": "10th",
-        "salary": "₹45000",
+        "salary": "₹20000",
         "age_limit": "",
         "vacancy": "2026",
         "last_date": "04/12/2026"
@@ -216,10 +198,10 @@
         "last_date": "04/12/2026"
     },
     {
-        "title": "Any Post Graduate (3,141 posts)",
+        "title": "Any Post Graduate (3,142 posts)",
         "apply_link": "https://www.freejobalert.com/search-jobs/any-post-graduate-government-jobs/",
         "qualification": "10th",
-        "salary": "₹100000",
+        "salary": "₹40000",
         "age_limit": "",
         "vacancy": "2026",
         "last_date": "04/12/2026"
@@ -267,6 +249,24 @@
         "salary": "",
         "age_limit": "",
         "vacancy": "2026",
+        "last_date": ""
+    },
+    {
+        "title": "IOCL Apprentice Online Form 2026 (500 Vacancy)",
+        "apply_link": "https://www.freejobalert.com/articles/iocl-apprentice-recruitment-2026-3079245",
+        "qualification": "10th",
+        "salary": "",
+        "age_limit": "18-24",
+        "vacancy": "500",
+        "last_date": ""
+    },
+    {
+        "title": "RRC Northern Railway Sports Quota Online Form 2026 (21 Vacancy)",
+        "apply_link": "https://www.freejobalert.com/articles/rrc-northern-railway-sports-quota-recruitment-2026-3085560",
+        "qualification": "10th",
+        "salary": "",
+        "age_limit": "18-25",
+        "vacancy": "21",
         "last_date": ""
     }
 ]
