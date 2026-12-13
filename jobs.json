@@ -1,23 +1,5 @@
 [
     {
-        "title": "Apply Online",
-        "apply_link": "https://ossc.gov.in/Pages/Post_detail_information.aspx",
-        "qualification": "iti",
-        "salary": "",
-        "age_limit": "",
-        "vacancy": "",
-        "last_date": ""
-    },
-    {
-        "title": "Recruitment Calendar",
-        "apply_link": "https://ossc.gov.in/Pages/View_Content.aspx?id=N5n/48rKoj1sNGZtqat51w==",
-        "qualification": "iti",
-        "salary": "",
-        "age_limit": "",
-        "vacancy": "",
-        "last_date": ""
-    },
-    {
         "title": "Recruitment Calendar",
         "apply_link": "https://opsc.gov.in/Pages/View_Content.aspx?id=N5n/48rKoj1sNGZtqat51w==",
         "qualification": "iti",
@@ -27,7 +9,7 @@
         "last_date": ""
     },
     {
-        "title": "911Closing this week35,687 posts",
+        "title": "913Closing this week35,691 posts",
         "apply_link": "https://www.freejobalert.com/last-date-reminder/",
         "qualification": "10th",
         "salary": "",
@@ -162,25 +144,25 @@
         "last_date": ""
     },
     {
-        "title": "10TH (13,580 posts)",
+        "title": "10TH (13,696 posts)",
         "apply_link": "https://www.freejobalert.com/search-jobs/10th-pass-government-jobs/",
         "qualification": "10th",
-        "salary": "₹18000",
+        "salary": "₹45000",
         "age_limit": "",
         "vacancy": "10",
         "last_date": "10/12/2026"
     },
     {
-        "title": "8TH (3,980 posts)",
+        "title": "8TH (4,093 posts)",
         "apply_link": "https://www.freejobalert.com/search-jobs/8th-pass-government-jobs/",
         "qualification": "10th",
-        "salary": "₹24590",
-        "age_limit": "18-37",
+        "salary": "₹10000",
+        "age_limit": "",
         "vacancy": "2026",
         "last_date": "08/12/2026"
     },
     {
-        "title": "12TH (32,545 posts)",
+        "title": "12TH (32,669 posts)",
         "apply_link": "https://www.freejobalert.com/search-jobs/12th-pass-government-jobs/",
         "qualification": "10th",
         "salary": "₹20000",
@@ -189,7 +171,7 @@
         "last_date": "11/12/2026"
     },
     {
-        "title": "Diploma (17,495 posts)",
+        "title": "Diploma (17,616 posts)",
         "apply_link": "https://www.freejobalert.com/search-jobs/diploma-government-jobs/",
         "qualification": "10th",
         "salary": "₹20000",
@@ -207,37 +189,37 @@
         "last_date": "07/12/2026"
     },
     {
-        "title": "B.Tech/B.E (13,628 posts)",
+        "title": "B.Tech/B.E (13,635 posts)",
         "apply_link": "https://www.freejobalert.com/search-jobs/btech-be-government-jobs/",
         "qualification": "10th",
-        "salary": "₹25000",
+        "salary": "₹20000",
         "age_limit": "",
         "vacancy": "2026",
         "last_date": "11/12/2026"
     },
     {
-        "title": "B.com (3,156 posts)",
+        "title": "B.com (3,159 posts)",
         "apply_link": "https://www.freejobalert.com/search-jobs/bcom-government-jobs/",
         "qualification": "10th",
-        "salary": "₹35400",
+        "salary": "₹45000",
         "age_limit": "",
         "vacancy": "2026",
         "last_date": "03/12/2026"
     },
     {
-        "title": "Any Graduate (12,972 posts)",
+        "title": "Any Graduate (12,977 posts)",
         "apply_link": "https://www.freejobalert.com/search-jobs/any-graduate-government-jobs/",
         "qualification": "10th",
-        "salary": "₹30000",
-        "age_limit": "",
+        "salary": "₹19500",
+        "age_limit": "18-40",
         "vacancy": "2026",
         "last_date": "11/12/2026"
     },
     {
-        "title": "Any Post Graduate (3,404 posts)",
+        "title": "Any Post Graduate (3,405 posts)",
         "apply_link": "https://www.freejobalert.com/search-jobs/any-post-graduate-government-jobs/",
         "qualification": "10th",
-        "salary": "₹18000",
+        "salary": "₹42000",
         "age_limit": "",
         "vacancy": "2026",
         "last_date": "11/12/2026"
@@ -258,6 +240,51 @@
         "salary": "",
         "age_limit": "",
         "vacancy": "",
+        "last_date": ""
+    },
+    {
+        "title": "PDUNIPPD Various Posts Recruitment 2026 (100 Vacancy)",
+        "apply_link": "https://www.freejobalert.com/articles/pdunippd-recruitment-2026-apply-online-for-100-deo-nurse-and-more-posts-3089568",
+        "qualification": "10th",
+        "salary": "₹12000",
+        "age_limit": "",
+        "vacancy": "100",
+        "last_date": ""
+    },
+    {
+        "title": "BEL Trainee Engineer, Trainee Officer Posts Online Form 2026 (155 Vacancy)",
+        "apply_link": "https://www.freejobalert.com/articles/bel-recruitment-2026-apply-online-for-155-trainee-engineer-trainee-officer-posts-3089301",
+        "qualification": "10th",
+        "salary": "",
+        "age_limit": "",
+        "vacancy": "",
+        "last_date": ""
+    },
+    {
+        "title": "BEL Senior Assistant Engineer Online Form 2026 (33 Vacancy)",
+        "apply_link": "https://www.freejobalert.com/articles/bel-senior-assistant-engineer-recruitment-2026-apply-online-for-33-posts-3088873",
+        "qualification": "10th",
+        "salary": "",
+        "age_limit": "",
+        "vacancy": "33",
+        "last_date": ""
+    },
+    {
+        "title": "ESIC Insurance Medical Officer Grade-II Offline Form 2027 (871 Vacancy)",
+        "apply_link": "https://www.freejobalert.com/articles/esic-insurance-medical-officer-grade-ii-recruitment-2027-3088625",
+        "qualification": "10th",
+        "salary": "",
+        "age_limit": "",
+        "vacancy": "871",
+        "last_date": ""
+    },
+    {
+        "title": "Bank of Baroda Various Posts Online Form 2026 (138 Vacancy)",
+        "apply_link": "https://www.freejobalert.com/articles/bob-recruitment-2026-deputy-manager-assistant-vice-president-3088536",
+        "qualification": "10th",
+        "salary": "",
+        "age_limit": "23-50",
+        "vacancy": "138",
         "last_date": ""
     }
 ]
