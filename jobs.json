@@ -1,5 +1,14 @@
 [
     {
+        "title": "RECRUITMENT",
+        "apply_link": "https://osssc.gov.in",
+        "qualification": "iti",
+        "salary": "",
+        "age_limit": "",
+        "vacancy": "",
+        "last_date": ""
+    },
+    {
         "title": "Recruitment Calendar",
         "apply_link": "https://opsc.gov.in/Pages/View_Content.aspx?id=N5n/48rKoj1sNGZtqat51w==",
         "qualification": "iti",
@@ -9,7 +18,7 @@
         "last_date": ""
     },
     {
-        "title": "781Closing this week34,494 posts",
+        "title": "789Closing this week34,769 posts",
         "apply_link": "https://www.freejobalert.com/last-date-reminder/",
         "qualification": "10th",
         "salary": "",
@@ -135,10 +144,10 @@
         "last_date": ""
     },
     {
-        "title": "10TH (11,395 posts)",
+        "title": "10TH (11,588 posts)",
         "apply_link": "https://www.freejobalert.com/search-jobs/10th-pass-government-jobs/",
         "qualification": "10th",
-        "salary": "₹35000",
+        "salary": "₹30000",
         "age_limit": "",
         "vacancy": "10",
         "last_date": "17/12/2026"
@@ -153,64 +162,64 @@
         "last_date": "14/12/2026"
     },
     {
-        "title": "12TH (29,984 posts)",
+        "title": "12TH (30,165 posts)",
         "apply_link": "https://www.freejobalert.com/search-jobs/12th-pass-government-jobs/",
         "qualification": "10th",
-        "salary": "₹20644",
+        "salary": "₹29200",
         "age_limit": "",
         "vacancy": "2026",
         "last_date": "17/12/2026"
     },
     {
-        "title": "Diploma (28,066 posts)",
+        "title": "Diploma (28,220 posts)",
         "apply_link": "https://www.freejobalert.com/search-jobs/diploma-government-jobs/",
         "qualification": "10th",
-        "salary": "₹20644",
+        "salary": "₹123100",
         "age_limit": "",
         "vacancy": "2026",
-        "last_date": "17/12/2026"
+        "last_date": "18/12/2026"
     },
     {
-        "title": "ITI (10,715 posts)",
+        "title": "ITI (10,716 posts)",
         "apply_link": "https://www.freejobalert.com/search-jobs/iti-government-jobs/",
         "qualification": "10th",
-        "salary": "₹18000",
-        "age_limit": "",
+        "salary": "₹19500",
+        "age_limit": "18-40",
         "vacancy": "10",
         "last_date": "11/12/2026"
     },
     {
-        "title": "B.Tech/B.E (8,728 posts)",
+        "title": "B.Tech/B.E (9,916 posts)",
         "apply_link": "https://www.freejobalert.com/search-jobs/btech-be-government-jobs/",
         "qualification": "10th",
-        "salary": "₹34200",
+        "salary": "₹50000",
         "age_limit": "",
         "vacancy": "2026",
-        "last_date": "17/12/2026"
+        "last_date": "18/12/2026"
     },
     {
-        "title": "B.com (3,413 posts)",
+        "title": "B.com (3,467 posts)",
         "apply_link": "https://www.freejobalert.com/search-jobs/bcom-government-jobs/",
         "qualification": "10th",
-        "salary": "₹29200",
-        "age_limit": "21-28",
+        "salary": "₹25000",
+        "age_limit": "21-38",
         "vacancy": "2026",
-        "last_date": "04/12/2026"
+        "last_date": "05/12/2026"
     },
     {
-        "title": "Any Graduate (28,637 posts)",
+        "title": "Any Graduate (28,875 posts)",
         "apply_link": "https://www.freejobalert.com/search-jobs/any-graduate-government-jobs/",
         "qualification": "10th",
-        "salary": "₹57700",
+        "salary": "₹123100",
         "age_limit": "",
         "vacancy": "2026",
-        "last_date": "17/12/2026"
+        "last_date": "18/12/2026"
     },
     {
-        "title": "Any Post Graduate (3,044 posts)",
+        "title": "Any Post Graduate (3,120 posts)",
         "apply_link": "https://www.freejobalert.com/search-jobs/any-post-graduate-government-jobs/",
         "qualification": "10th",
-        "salary": "₹144200",
+        "salary": "₹67700",
         "age_limit": "",
         "vacancy": "2026",
         "last_date": "17/12/2026"
@@ -258,24 +267,6 @@
         "salary": "",
         "age_limit": "",
         "vacancy": "",
-        "last_date": ""
-    },
-    {
-        "title": "IRCON Apprentices Posts Online Form 2026",
-        "apply_link": "https://www.freejobalert.com/articles/ircon-to-recruit-54-apprentices-posts-3074181",
-        "qualification": "10th",
-        "salary": "₹12000",
-        "age_limit": "",
-        "vacancy": "54",
-        "last_date": ""
-    },
-    {
-        "title": "WAPCOS Various Posts Online Form 2026 (184 Vacancy)",
-        "apply_link": "https://www.freejobalert.com/articles/wapcos-recruitment-2026-field-supervisors-field-supervisor-3090378",
-        "qualification": "10th",
-        "salary": "",
-        "age_limit": "",
-        "vacancy": "184",
         "last_date": ""
     }
 ]
