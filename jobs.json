@@ -1,6 +1,15 @@
 [
     {
-        "title": "601Closing this week12,557 posts",
+        "title": "RECRUITMENT",
+        "apply_link": "https://osssc.gov.in",
+        "qualification": "iti",
+        "salary": "",
+        "age_limit": "",
+        "vacancy": "",
+        "last_date": "22/12/2026"
+    },
+    {
+        "title": "611Closing this week12,585 posts",
         "apply_link": "https://www.freejobalert.com/last-date-reminder/",
         "qualification": "10th",
         "salary": "",
@@ -45,33 +54,6 @@
         "last_date": "1/1/2017"
     },
     {
-        "title": "RRC ER Various Posts Online Form 2026 (3304 Vacancy)",
-        "apply_link": "https://www.freejobalert.com/articles/rrc-er-recruitment-2026-fitter-electrician-carpenter-3090654",
-        "qualification": "10th",
-        "salary": "",
-        "age_limit": "",
-        "vacancy": "3304",
-        "last_date": ""
-    },
-    {
-        "title": "KPTCL Junior Station Attendant & Junior Powerman Online Form 2027 (1375 Vacancy)",
-        "apply_link": "https://www.freejobalert.com/articles/kptcl-junior-station-attendant-and-junior-powerman-recruitment-2027-3090926",
-        "qualification": "10th",
-        "salary": "",
-        "age_limit": "",
-        "vacancy": "1375",
-        "last_date": ""
-    },
-    {
-        "title": "NABARD 158 Grade A Online Form 2026",
-        "apply_link": "https://www.freejobalert.com/articles/nabard-grade-a-assistant-manager-recruitment-2026-3092379",
-        "qualification": "10th",
-        "salary": "",
-        "age_limit": "",
-        "vacancy": "158",
-        "last_date": ""
-    },
-    {
         "title": "NLC 544 Apprentice Posts Online Form 2026-27",
         "apply_link": "https://www.freejobalert.com/articles/nlc-apprentice-recruitment-2026-3092383",
         "qualification": "10th",
@@ -90,12 +72,12 @@
         "last_date": "4/3/2023"
     },
     {
-        "title": "IPPB Assistant Manager, Junior Associate Posts Online Form 2026 (285 Vacancy)",
-        "apply_link": "https://www.freejobalert.com/articles/ippb-recruitment-2026-apply-online-for-285-assistant-manager-junior-associate-posts-3092278",
+        "title": "RRC ER Various Posts Online Form 2026 (3304 Vacancy)",
+        "apply_link": "https://www.freejobalert.com/articles/rrc-er-recruitment-2026-fitter-electrician-carpenter-3090654",
         "qualification": "10th",
         "salary": "",
         "age_limit": "",
-        "vacancy": "285",
+        "vacancy": "3304",
         "last_date": ""
     },
     {
@@ -106,6 +88,15 @@
         "age_limit": "",
         "vacancy": "500",
         "last_date": "10/08/2022"
+    },
+    {
+        "title": "NHPC 205 Trainee Engineer Online Form 2026",
+        "apply_link": "https://www.freejobalert.com/articles/nhpc-trainee-engineer-recruitment-2026-3084247",
+        "qualification": "10th",
+        "salary": "",
+        "age_limit": "",
+        "vacancy": "205",
+        "last_date": "39/1/2019"
     },
     {
         "title": "National Seeds Corporation 177 Trainee Online Form 2027",
@@ -126,6 +117,15 @@
         "last_date": "19/11/0011"
     },
     {
+        "title": "Bank of Baroda Various Posts Online Form 2026 (105 Vacancy)",
+        "apply_link": "https://www.freejobalert.com/articles/bob-recruitment-2026-ai-engineer-company-secretariat-officer-3088530",
+        "qualification": "10th",
+        "salary": "",
+        "age_limit": "23-37",
+        "vacancy": "105",
+        "last_date": ""
+    },
+    {
         "title": "RBI Grade A Officer Online Form 2026",
         "apply_link": "https://www.freejobalert.com/articles/rbi-grade-a-recruitment-notification-2026-3086126",
         "qualification": "10th",
@@ -144,102 +144,93 @@
         "last_date": ""
     },
     {
-        "title": "10TH (7,741 posts)",
+        "title": "10TH (7,929 posts)",
         "apply_link": "https://www.freejobalert.com/search-jobs/10th-pass-government-jobs/",
         "qualification": "10th",
-        "salary": "₹41300",
-        "age_limit": "18-40",
+        "salary": "₹21700",
+        "age_limit": "",
         "vacancy": "10",
-        "last_date": "19/12/2026"
+        "last_date": "21/12/2026"
     },
     {
-        "title": "8TH (641 posts)",
+        "title": "8TH (659 posts)",
         "apply_link": "https://www.freejobalert.com/search-jobs/8th-pass-government-jobs/",
         "qualification": "10th",
-        "salary": "₹7944",
-        "age_limit": "21-40",
+        "salary": "₹10000",
+        "age_limit": "18-44",
         "vacancy": "2026",
         "last_date": "16/12/2026"
     },
     {
-        "title": "12TH (13,652 posts)",
+        "title": "12TH (13,798 posts)",
         "apply_link": "https://www.freejobalert.com/search-jobs/12th-pass-government-jobs/",
         "qualification": "10th",
-        "salary": "₹16000",
-        "age_limit": "18-35",
+        "salary": "₹21700",
+        "age_limit": "",
         "vacancy": "2026",
-        "last_date": "19/12/2026"
+        "last_date": "21/12/2026"
     },
     {
-        "title": "Diploma (12,972 posts)",
+        "title": "Diploma (13,347 posts)",
         "apply_link": "https://www.freejobalert.com/search-jobs/diploma-government-jobs/",
         "qualification": "10th",
-        "salary": "₹56100",
+        "salary": "₹21700",
         "age_limit": "",
         "vacancy": "2026",
-        "last_date": "21/12/2026"
+        "last_date": "22/12/2026"
     },
     {
-        "title": "ITI (12,569 posts)",
+        "title": "ITI (12,702 posts)",
         "apply_link": "https://www.freejobalert.com/search-jobs/iti-government-jobs/",
         "qualification": "10th",
-        "salary": "₹30000",
-        "age_limit": "18-44",
+        "salary": "₹29000",
+        "age_limit": "21-28",
         "vacancy": "12",
-        "last_date": "14/12/2026"
+        "last_date": "16/12/2026"
     },
     {
-        "title": "B.Tech/B.E (12,233 posts)",
+        "title": "B.Tech/B.E (12,503 posts)",
         "apply_link": "https://www.freejobalert.com/search-jobs/btech-be-government-jobs/",
-        "qualification": "10th",
-        "salary": "₹58560",
-        "age_limit": "",
-        "vacancy": "2026",
-        "last_date": "21/12/2026"
-    },
-    {
-        "title": "B.com (3,129 posts)",
-        "apply_link": "https://www.freejobalert.com/search-jobs/bcom-government-jobs/",
-        "qualification": "10th",
-        "salary": "₹13650",
-        "age_limit": "",
-        "vacancy": "2026",
-        "last_date": "13/12/2026"
-    },
-    {
-        "title": "Any Graduate (13,438 posts)",
-        "apply_link": "https://www.freejobalert.com/search-jobs/any-graduate-government-jobs/",
-        "qualification": "10th",
-        "salary": "₹54505",
-        "age_limit": "",
-        "vacancy": "2026",
-        "last_date": "21/12/2026"
-    },
-    {
-        "title": "Any Post Graduate (2,790 posts)",
-        "apply_link": "https://www.freejobalert.com/search-jobs/any-post-graduate-government-jobs/",
-        "qualification": "10th",
-        "salary": "₹52000",
-        "age_limit": "",
-        "vacancy": "2026",
-        "last_date": "21/12/2026"
-    },
-    {
-        "title": "NLC Junior Engineer Trainee Online Form 2027 (74 Vacancy)",
-        "apply_link": "https://www.freejobalert.com/articles/nlc-junior-engineer-trainee-recruitment-2027-3092407",
         "qualification": "10th",
         "salary": "",
         "age_limit": "",
         "vacancy": "2026",
-        "last_date": ""
+        "last_date": "22/12/2026"
     },
     {
-        "title": "BARC OCES DGFS Scientific Officer Online Form 2027",
-        "apply_link": "https://www.freejobalert.com/articles/barc-oces-dgfs-recruitment-2027-3088340",
+        "title": "B.com (3,305 posts)",
+        "apply_link": "https://www.freejobalert.com/search-jobs/bcom-government-jobs/",
         "qualification": "10th",
-        "salary": "₹30000",
+        "salary": "₹25000",
         "age_limit": "",
-        "vacancy": "2027",
-        "last_date": "03/11/0009"
+        "vacancy": "2026",
+        "last_date": "14/12/2026"
+    },
+    {
+        "title": "Any Graduate (13,834 posts)",
+        "apply_link": "https://www.freejobalert.com/search-jobs/any-graduate-government-jobs/",
+        "qualification": "10th",
+        "salary": "₹21700",
+        "age_limit": "",
+        "vacancy": "2026",
+        "last_date": "22/12/2026"
+    },
+    {
+        "title": "Any Post Graduate (2,994 posts)",
+        "apply_link": "https://www.freejobalert.com/search-jobs/any-post-graduate-government-jobs/",
+        "qualification": "10th",
+        "salary": "₹40000",
+        "age_limit": "",
+        "vacancy": "2026",
+        "last_date": "22/12/2026"
+    },
+    {
+        "title": "CAPF Assistant Commandant (GD) Offline Form 2026 (81 Vacancy)",
+        "apply_link": "https://www.freejobalert.com/articles/capf-assistant-commandant-ldce-recruitment-2026-3093178",
+        "qualification": "10th",
+        "salary": "₹56100",
+        "age_limit": "",
+        "vacancy": "81",
+        "last_date": ""
     }
 ]
