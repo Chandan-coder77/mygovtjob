@@ -1,5 +1,14 @@
 [
     {
+        "title": "RECRUITMENT",
+        "apply_link": "https://osssc.gov.in",
+        "qualification": "iti",
+        "salary": "",
+        "age_limit": "",
+        "vacancy": "",
+        "last_date": "28/12/2026"
+    },
+    {
         "title": "Recruitment Calendar",
         "apply_link": "https://opsc.gov.in/recruitment_calendar/",
         "qualification": "iti",
@@ -27,7 +36,7 @@
         "last_date": ""
     },
     {
-        "title": "636Closing this week11,422 posts",
+        "title": "641Closing this week15,095 posts",
         "apply_link": "https://www.freejobalert.com/last-date-reminder/",
         "qualification": "10th",
         "salary": "",
@@ -36,7 +45,7 @@
         "last_date": ""
     },
     {
-        "title": "3 DAYS LEFT SLPRB AP Police Constable, SI, Driver Online Form 2026",
+        "title": "2 DAYS LEFT SLPRB AP Police Constable, SI, Driver Online Form 2026",
         "apply_link": "https://www.freejobalert.com/articles/slprb-ap-police-recruitment-2026-apply-online-for-2050-constbale-si-driver-and-more-posts-3067847",
         "qualification": "10th",
         "salary": "₹25220",
@@ -45,7 +54,7 @@
         "last_date": ""
     },
     {
-        "title": "6 DAYS LEFT PSPCL 2500 Apprentice Lineman Online Form 2026",
+        "title": "5 DAYS LEFT PSPCL 2500 Apprentice Lineman Online Form 2026",
         "apply_link": "https://www.freejobalert.com/articles/pspcl-lineman-apprentice-recruitment-2026-3085749",
         "qualification": "10th",
         "salary": "",
@@ -54,7 +63,7 @@
         "last_date": "1/1/2017"
     },
     {
-        "title": "7 DAYS LEFT UKSSSC Constable Online Form 2026 (1684 Vacancy)",
+        "title": "6 DAYS LEFT UKSSSC Constable Online Form 2026 (1684 Vacancy)",
         "apply_link": "https://www.freejobalert.com/articles/uksssc-recruitment-2026-uttarakhand-constable-civil-police-3082036",
         "qualification": "10th",
         "salary": "",
@@ -63,12 +72,12 @@
         "last_date": "51/84/2026"
     },
     {
-        "title": "7 DAYS LEFT BPSC 935 AEDO Online Form 2026",
-        "apply_link": "https://www.freejobalert.com/articles/bpsc-aedo-recruitment-2026-3084924",
+        "title": "7 DAYS LEFT PSPCL Various Posts Walk-in 2026",
+        "apply_link": "https://www.freejobalert.com/articles/pspcl-recruitment-2026-sub-station-attendant-lineman-3090606",
         "qualification": "10th",
         "salary": "",
-        "age_limit": "21-37",
-        "vacancy": "935",
+        "age_limit": "",
+        "vacancy": "1450",
         "last_date": ""
     },
     {
@@ -198,74 +207,56 @@
         "last_date": "19/11/0011"
     },
     {
-        "title": "10TH (7,281 posts)",
+        "title": "10TH (7,489 posts)",
         "apply_link": "https://www.freejobalert.com/search-jobs/10th-pass-government-jobs/",
         "qualification": "10th",
-        "salary": "₹28000",
+        "salary": "₹57000",
         "age_limit": "",
         "vacancy": "10",
         "last_date": "22/12/2026"
     },
     {
-        "title": "8TH (681 posts)",
+        "title": "8TH (666 posts)",
         "apply_link": "https://www.freejobalert.com/search-jobs/8th-pass-government-jobs/",
         "qualification": "10th",
-        "salary": "₹11550",
-        "age_limit": "",
+        "salary": "₹12000",
+        "age_limit": "21-40",
         "vacancy": "2026",
         "last_date": "17/12/2026"
     },
     {
-        "title": "12TH (13,615 posts)",
+        "title": "12TH (13,573 posts)",
         "apply_link": "https://www.freejobalert.com/search-jobs/12th-pass-government-jobs/",
         "qualification": "10th",
-        "salary": "₹28000",
-        "age_limit": "18-54",
+        "salary": "₹57000",
+        "age_limit": "",
         "vacancy": "2026",
         "last_date": "22/12/2026"
     },
     {
-        "title": "Diploma (13,885 posts)",
+        "title": "Diploma (15,262 posts)",
         "apply_link": "https://www.freejobalert.com/search-jobs/diploma-government-jobs/",
         "qualification": "10th",
-        "salary": "₹44900",
-        "age_limit": "18-42",
-        "vacancy": "2026",
-        "last_date": "22/12/2026"
-    },
-    {
-        "title": "ITI (12,196 posts)",
-        "apply_link": "https://www.freejobalert.com/search-jobs/iti-government-jobs/",
-        "qualification": "10th",
-        "salary": "₹19900",
-        "age_limit": "18-42",
-        "vacancy": "12",
-        "last_date": "19/12/2026"
-    },
-    {
-        "title": "B.Tech/B.E (13,338 posts)",
-        "apply_link": "https://www.freejobalert.com/search-jobs/btech-be-government-jobs/",
-        "qualification": "10th",
-        "salary": "₹29200",
-        "age_limit": "21-30",
+        "salary": "₹20000",
+        "age_limit": "",
         "vacancy": "2026",
         "last_date": "23/12/2026"
     },
     {
-        "title": "B.com (2,422 posts)",
-        "apply_link": "https://www.freejobalert.com/search-jobs/bcom-government-jobs/",
+        "title": "ITI (12,129 posts)",
+        "apply_link": "https://www.freejobalert.com/search-jobs/iti-government-jobs/",
         "qualification": "10th",
-        "salary": "₹28000",
+        "salary": "₹20000",
         "age_limit": "",
-        "vacancy": "2026",
-        "last_date": "18/12/2026"
+        "vacancy": "12",
+        "last_date": "21/12/2026"
     },
     {
-        "title": "Any Graduate (15,806 posts)",
-        "apply_link": "https://www.freejobalert.com/search-jobs/any-graduate-government-jobs/",
+        "title": "B.Tech/B.E (14,582 posts)",
+        "apply_link": "https://www.freejobalert.com/search-jobs/btech-be-government-jobs/",
         "qualification": "10th",
-        "salary": "₹44900",
-        "age_limit": "18-54",
+        "salary": "₹16000",
+        "age_limit": "",
         "vacancy": "2026",
         "last_date": "23/12/2026"
     }
