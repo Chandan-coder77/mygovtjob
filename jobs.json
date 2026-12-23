@@ -1,14 +1,5 @@
 [
     {
-        "title": "RECRUITMENT",
-        "apply_link": "https://osssc.gov.in",
-        "qualification": "iti",
-        "salary": "",
-        "age_limit": "",
-        "vacancy": "",
-        "last_date": "22/12/2026"
-    },
-    {
         "title": "Recruitment Calendar",
         "apply_link": "https://opsc.gov.in/recruitment_calendar/",
         "qualification": "iti",
@@ -36,16 +27,7 @@
         "last_date": ""
     },
     {
-        "title": "211New jobs3,288 posts · last 24 hrs",
-        "apply_link": "https://www.freejobalert.com/new-updates/",
-        "qualification": "10th",
-        "salary": "",
-        "age_limit": "",
-        "vacancy": "",
-        "last_date": "22/12/2026"
-    },
-    {
-        "title": "628Closing this week10,629 posts",
+        "title": "630Closing this week11,474 posts",
         "apply_link": "https://www.freejobalert.com/last-date-reminder/",
         "qualification": "10th",
         "salary": "",
@@ -87,6 +69,15 @@
         "salary": "",
         "age_limit": "21-37",
         "vacancy": "935",
+        "last_date": ""
+    },
+    {
+        "title": "OICL AO Posts Online Form 2026 (596 Vacancy)",
+        "apply_link": "https://www.freejobalert.com/articles/oicl-ao-recruitment-2026-3093319",
+        "qualification": "10th",
+        "salary": "",
+        "age_limit": "",
+        "vacancy": "596",
         "last_date": ""
     },
     {
@@ -216,19 +207,19 @@
         "last_date": "16/12/2026"
     },
     {
-        "title": "12TH (12,197 posts)",
+        "title": "12TH (12,591 posts)",
         "apply_link": "https://www.freejobalert.com/search-jobs/12th-pass-government-jobs/",
         "qualification": "10th",
-        "salary": "₹9960",
-        "age_limit": "21-40",
+        "salary": "₹22000",
+        "age_limit": "",
         "vacancy": "2026",
         "last_date": "21/12/2026"
     },
     {
-        "title": "Diploma (12,534 posts)",
+        "title": "Diploma (12,537 posts)",
         "apply_link": "https://www.freejobalert.com/search-jobs/diploma-government-jobs/",
         "qualification": "10th",
-        "salary": "₹17000",
+        "salary": "₹22000",
         "age_limit": "",
         "vacancy": "2026",
         "last_date": "22/12/2026"
@@ -243,11 +234,11 @@
         "last_date": "16/12/2026"
     },
     {
-        "title": "B.Tech/B.E (11,693 posts)",
+        "title": "B.Tech/B.E (12,147 posts)",
         "apply_link": "https://www.freejobalert.com/search-jobs/btech-be-government-jobs/",
         "qualification": "10th",
-        "salary": "₹37000",
-        "age_limit": "",
+        "salary": "₹56100",
+        "age_limit": "19-25",
         "vacancy": "2026",
         "last_date": "22/12/2026"
     }
