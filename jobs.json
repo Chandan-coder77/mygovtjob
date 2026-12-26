@@ -1,5 +1,14 @@
 [
     {
+        "title": "RECRUITMENT",
+        "apply_link": "https://osssc.gov.in",
+        "qualification": "iti",
+        "salary": "",
+        "age_limit": "",
+        "vacancy": "",
+        "last_date": "28/12/2026"
+    },
+    {
         "title": "Recruitment Calendar",
         "apply_link": "https://opsc.gov.in/recruitment_calendar/",
         "qualification": "iti",
@@ -27,7 +36,7 @@
         "last_date": ""
     },
     {
-        "title": "1,007Closing this week27,747 posts",
+        "title": "1,020Closing this week29,183 posts",
         "apply_link": "https://www.freejobalert.com/last-date-reminder/",
         "qualification": "10th",
         "salary": "",
@@ -117,15 +126,6 @@
         "last_date": "61/8/5101"
     },
     {
-        "title": "OICL AO Posts Online Form 2026 (596 Vacancy)",
-        "apply_link": "https://www.freejobalert.com/articles/oicl-ao-recruitment-2026-3093319",
-        "qualification": "10th",
-        "salary": "",
-        "age_limit": "",
-        "vacancy": "596",
-        "last_date": ""
-    },
-    {
         "title": "NMDC Junior Engineer, Junior Associate Posts Online Form 2026 (208 Vacancy)",
         "apply_link": "https://www.freejobalert.com/articles/nmdc-junior-associate-junior-engineer-recruitment-2026-3093980",
         "qualification": "10th",
@@ -171,15 +171,6 @@
         "last_date": ""
     },
     {
-        "title": "UP Police SI Online Form 2027 (1668 Vacancies)",
-        "apply_link": "https://www.freejobalert.com/articles/up-police-si-recruitment-2026-3087587",
-        "qualification": "10th",
-        "salary": "₹35400",
-        "age_limit": "21-28",
-        "vacancy": "",
-        "last_date": ""
-    },
-    {
         "title": "Indian Coast Guard Assistant Commandant Online Form 2026 (170 Vacancy)",
         "apply_link": "https://www.freejobalert.com/articles/indian-coast-guard-assistant-commandant-recruitment-2026-3088228",
         "qualification": "10th",
@@ -187,6 +178,15 @@
         "age_limit": "21-25",
         "vacancy": "170",
         "last_date": "19/11/0011"
+    },
+    {
+        "title": "UP Police SI Online Form 2027 (1668 Vacancies)",
+        "apply_link": "https://www.freejobalert.com/articles/up-police-si-recruitment-2026-3087587",
+        "qualification": "10th",
+        "salary": "₹35400",
+        "age_limit": "21-28",
+        "vacancy": "",
+        "last_date": ""
     },
     {
         "title": "UPSRTC Conductor Online Form 2026 (4087 Vacancy)",
@@ -198,10 +198,10 @@
         "last_date": ""
     },
     {
-        "title": "10TH (16,656 posts)",
+        "title": "10TH (17,315 posts)",
         "apply_link": "https://www.freejobalert.com/search-jobs/10th-pass-government-jobs/",
         "qualification": "10th",
-        "salary": "₹18000",
+        "salary": "₹15000",
         "age_limit": "",
         "vacancy": "10",
         "last_date": "24/12/2026"
@@ -216,19 +216,19 @@
         "last_date": "18/12/2026"
     },
     {
-        "title": "12TH (24,212 posts)",
+        "title": "12TH (24,221 posts)",
         "apply_link": "https://www.freejobalert.com/search-jobs/12th-pass-government-jobs/",
         "qualification": "10th",
-        "salary": "₹9000",
+        "salary": "₹20000",
         "age_limit": "",
         "vacancy": "2026",
         "last_date": "24/12/2026"
     },
     {
-        "title": "Diploma (15,786 posts)",
+        "title": "Diploma (16,177 posts)",
         "apply_link": "https://www.freejobalert.com/search-jobs/diploma-government-jobs/",
         "qualification": "10th",
-        "salary": "₹56000",
+        "salary": "₹15000",
         "age_limit": "",
         "vacancy": "2026",
         "last_date": "24/12/2026"
@@ -239,25 +239,16 @@
         "qualification": "10th",
         "salary": "₹18000",
         "age_limit": "",
-        "vacancy": "18",
+        "vacancy": "2026",
         "last_date": "22/12/2026"
     },
     {
-        "title": "B.Tech/B.E (14,336 posts)",
+        "title": "B.Tech/B.E (14,475 posts)",
         "apply_link": "https://www.freejobalert.com/search-jobs/btech-be-government-jobs/",
         "qualification": "10th",
-        "salary": "₹20000",
+        "salary": "₹28000",
         "age_limit": "",
         "vacancy": "2026",
         "last_date": "24/12/2026"
-    },
-    {
-        "title": "B.com (2,592 posts)",
-        "apply_link": "https://www.freejobalert.com/search-jobs/bcom-government-jobs/",
-        "qualification": "10th",
-        "salary": "₹11000",
-        "age_limit": "18-40",
-        "vacancy": "2026",
-        "last_date": "18/12/2026"
     }
 ]
