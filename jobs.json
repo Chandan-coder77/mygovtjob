@@ -1,5 +1,14 @@
 [
     {
+        "title": "RECRUITMENT",
+        "apply_link": "https://osssc.gov.in",
+        "qualification": "iti",
+        "salary": "",
+        "age_limit": "",
+        "vacancy": "",
+        "last_date": "28/12/2026"
+    },
+    {
         "title": "Recruitment Calendar",
         "apply_link": "https://opsc.gov.in/recruitment_calendar/",
         "qualification": "iti",
@@ -117,24 +126,6 @@
         "last_date": "61/8/5101"
     },
     {
-        "title": "NMDC Junior Engineer, Junior Associate Posts Online Form 2026 (208 Vacancy)",
-        "apply_link": "https://www.freejobalert.com/articles/nmdc-junior-associate-junior-engineer-recruitment-2026-3093980",
-        "qualification": "10th",
-        "salary": "₹31000",
-        "age_limit": "",
-        "vacancy": "208",
-        "last_date": "11/4/2002"
-    },
-    {
-        "title": "NMDC Maintenance Assistant Online Form 2026 (200 Vacancy)",
-        "apply_link": "https://www.freejobalert.com/articles/nmdc-maintenance-assistant-recruitment-2026-3093947",
-        "qualification": "10th",
-        "salary": "₹27850",
-        "age_limit": "",
-        "vacancy": "200",
-        "last_date": "11/4/2002"
-    },
-    {
         "title": "Bank of Maharashtra Generalist Officer Online Form 2026 (500 Vacancy)",
         "apply_link": "https://www.freejobalert.com/articles/bank-of-maharashtra-generalist-officer-recruitment-2026-3090465",
         "qualification": "10th",
@@ -171,6 +162,24 @@
         "last_date": "19/11/0011"
     },
     {
+        "title": "BARC OCES DGFS Scientific Officer Online Form 2027",
+        "apply_link": "https://www.freejobalert.com/articles/barc-oces-dgfs-recruitment-2027-3088340",
+        "qualification": "10th",
+        "salary": "₹30000",
+        "age_limit": "",
+        "vacancy": "2027",
+        "last_date": "03/11/0009"
+    },
+    {
+        "title": "RRC ER Various Posts Online Form 2026 (3304 Vacancy)",
+        "apply_link": "https://www.freejobalert.com/articles/rrc-er-recruitment-2026-fitter-electrician-carpenter-3090654",
+        "qualification": "10th",
+        "salary": "",
+        "age_limit": "",
+        "vacancy": "3304",
+        "last_date": ""
+    },
+    {
         "title": "UP Police SI Online Form 2027 (1668 Vacancies)",
         "apply_link": "https://www.freejobalert.com/articles/up-police-si-recruitment-2026-3087587",
         "qualification": "10th",
@@ -186,15 +195,6 @@
         "salary": "",
         "age_limit": "",
         "vacancy": "4087",
-        "last_date": ""
-    },
-    {
-        "title": "RRC ER Various Posts Online Form 2026 (3304 Vacancy)",
-        "apply_link": "https://www.freejobalert.com/articles/rrc-er-recruitment-2026-fitter-electrician-carpenter-3090654",
-        "qualification": "10th",
-        "salary": "",
-        "age_limit": "",
-        "vacancy": "3304",
         "last_date": ""
     },
     {
@@ -259,14 +259,5 @@
         "age_limit": "",
         "vacancy": "2026",
         "last_date": "18/12/2026"
-    },
-    {
-        "title": "Any Graduate (14,613 posts)",
-        "apply_link": "https://www.freejobalert.com/search-jobs/any-graduate-government-jobs/",
-        "qualification": "10th",
-        "salary": "₹21700",
-        "age_limit": "18-35",
-        "vacancy": "2026",
-        "last_date": "24/12/2026"
     }
 ]
