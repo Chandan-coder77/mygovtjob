@@ -1,14 +1,5 @@
 [
     {
-        "title": "RECRUITMENT",
-        "apply_link": "https://osssc.gov.in",
-        "qualification": "iti",
-        "salary": "",
-        "age_limit": "",
-        "vacancy": "",
-        "last_date": "28/12/2026"
-    },
-    {
         "title": "Recruitment Calendar",
         "apply_link": "https://opsc.gov.in/recruitment_calendar/",
         "qualification": "iti",
@@ -259,5 +250,23 @@
         "age_limit": "18-28",
         "vacancy": "2026",
         "last_date": "25/12/2026"
+    },
+    {
+        "title": "B.com (2,624 posts)",
+        "apply_link": "https://www.freejobalert.com/search-jobs/bcom-government-jobs/",
+        "qualification": "10th",
+        "salary": "₹12000",
+        "age_limit": "",
+        "vacancy": "2026",
+        "last_date": "18/12/2026"
+    },
+    {
+        "title": "Any Graduate (14,613 posts)",
+        "apply_link": "https://www.freejobalert.com/search-jobs/any-graduate-government-jobs/",
+        "qualification": "10th",
+        "salary": "₹21700",
+        "age_limit": "18-35",
+        "vacancy": "2026",
+        "last_date": "24/12/2026"
     }
 ]
