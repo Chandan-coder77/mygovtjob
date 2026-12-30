@@ -1,32 +1,5 @@
 [
     {
-        "title": "Recruitment Calendar",
-        "apply_link": "https://opsc.gov.in/recruitment_calendar/",
-        "qualification": "iti",
-        "salary": "",
-        "age_limit": "",
-        "vacancy": "750",
-        "last_date": ""
-    },
-    {
-        "title": "IMPORTANT: OPSC follows a robust, transparent and merit based process in all the recruitments. Any assurance for selection by unscrupulous elements should not only be ignored, but be brought to our notice for remedial measures. Please inform to the following number 0671-2304090 & 0671-2301107 and email id : opsc@od.gov.in",
-        "apply_link": "https://opsc.gov.in",
-        "qualification": "iti",
-        "salary": "",
-        "age_limit": "",
-        "vacancy": "",
-        "last_date": ""
-    },
-    {
-        "title": "calendar_month Recruitment Calendar View recruitment schedule chevron_right",
-        "apply_link": "https://opsc.gov.in/recruitment_calendar",
-        "qualification": "iti",
-        "salary": "",
-        "age_limit": "",
-        "vacancy": "750",
-        "last_date": ""
-    },
-    {
         "title": "900Closing this week23,161 posts",
         "apply_link": "https://www.freejobalert.com/last-date-reminder/",
         "qualification": "10th",
@@ -180,13 +153,13 @@
         "last_date": ""
     },
     {
-        "title": "10TH (55,592 posts)",
+        "title": "10TH (61,251 posts)",
         "apply_link": "https://www.freejobalert.com/search-jobs/10th-pass-government-jobs/",
         "qualification": "10th",
         "salary": "₹54175",
-        "age_limit": "18-40",
+        "age_limit": "",
         "vacancy": "10",
-        "last_date": "28/12/2026"
+        "last_date": "29/12/2026"
     },
     {
         "title": "8TH (690 posts)",
@@ -198,11 +171,11 @@
         "last_date": "18/12/2026"
     },
     {
-        "title": "12TH (22,518 posts)",
+        "title": "12TH (28,177 posts)",
         "apply_link": "https://www.freejobalert.com/search-jobs/12th-pass-government-jobs/",
         "qualification": "10th",
         "salary": "₹10000",
-        "age_limit": "21-45",
+        "age_limit": "",
         "vacancy": "2026",
         "last_date": "28/12/2026"
     },
@@ -211,7 +184,7 @@
         "apply_link": "https://www.freejobalert.com/search-jobs/diploma-government-jobs/",
         "qualification": "10th",
         "salary": "₹54175",
-        "age_limit": "18-40",
+        "age_limit": "21-28",
         "vacancy": "2026",
         "last_date": "29/12/2026"
     },
@@ -220,33 +193,42 @@
         "apply_link": "https://www.freejobalert.com/search-jobs/iti-government-jobs/",
         "qualification": "10th",
         "salary": "₹18000",
-        "age_limit": "",
+        "age_limit": "21-28",
         "vacancy": "2026",
         "last_date": "24/12/2026"
     },
     {
-        "title": "B.Tech/B.E (12,135 posts)",
+        "title": "B.Tech/B.E (12,731 posts)",
         "apply_link": "https://www.freejobalert.com/search-jobs/btech-be-government-jobs/",
         "qualification": "10th",
-        "salary": "₹54175",
-        "age_limit": "18-40",
+        "salary": "₹30000",
+        "age_limit": "",
         "vacancy": "2026",
         "last_date": "29/12/2026"
     },
     {
-        "title": "B.com (2,833 posts)",
+        "title": "B.com (2,834 posts)",
         "apply_link": "https://www.freejobalert.com/search-jobs/bcom-government-jobs/",
         "qualification": "10th",
-        "salary": "₹35400",
+        "salary": "₹20000",
         "age_limit": "",
         "vacancy": "2026",
         "last_date": "22/12/2026"
     },
     {
-        "title": "Any Graduate (15,016 posts)",
+        "title": "Any Graduate (14,423 posts)",
         "apply_link": "https://www.freejobalert.com/search-jobs/any-graduate-government-jobs/",
         "qualification": "10th",
-        "salary": "₹8700",
+        "salary": "₹100000",
+        "age_limit": "",
+        "vacancy": "2026",
+        "last_date": "29/12/2026"
+    },
+    {
+        "title": "Any Post Graduate (3,150 posts)",
+        "apply_link": "https://www.freejobalert.com/search-jobs/any-post-graduate-government-jobs/",
+        "qualification": "10th",
+        "salary": "₹67000",
         "age_limit": "",
         "vacancy": "2026",
         "last_date": "29/12/2026"
