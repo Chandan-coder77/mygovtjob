@@ -1,5 +1,14 @@
 [
     {
+        "title": "RECRUITMENT",
+        "apply_link": "https://osssc.gov.in",
+        "qualification": "iti",
+        "salary": "",
+        "age_limit": "",
+        "vacancy": "",
+        "last_date": ""
+    },
+    {
         "title": "Recruitment Calendar",
         "apply_link": "https://opsc.gov.in/recruitment_calendar/",
         "qualification": "iti",
@@ -117,15 +126,6 @@
         "last_date": "05/02/2027"
     },
     {
-        "title": "UIIC 400 Assistant Online Form 2026",
-        "apply_link": "https://www.freejobalert.com/articles/uiic-assistant-recruitment-2026-3093749",
-        "qualification": "10th",
-        "salary": "",
-        "age_limit": "",
-        "vacancy": "400",
-        "last_date": ""
-    },
-    {
         "title": "Indian Navy SSC Officer Online Form 2027 (270 Vacancy)",
         "apply_link": "https://www.freejobalert.com/articles/indian-navy-ssc-officer-recruitment-2027-3094078",
         "qualification": "10th",
@@ -162,6 +162,15 @@
         "last_date": "03/18/2018"
     },
     {
+        "title": "UIIC 400 Assistant Online Form 2026",
+        "apply_link": "https://www.freejobalert.com/articles/uiic-assistant-recruitment-2026-3093749",
+        "qualification": "10th",
+        "salary": "",
+        "age_limit": "",
+        "vacancy": "400",
+        "last_date": ""
+    },
+    {
         "title": "IIT Delhi Non Teaching Online Form 2026 (200 Vacancy)",
         "apply_link": "https://www.freejobalert.com/articles/iit-delhi-recruitment-2026-assistant-technical-assistant-3093446",
         "qualification": "10th",
@@ -192,8 +201,8 @@
         "title": "10TH (64,601 posts)",
         "apply_link": "https://www.freejobalert.com/search-jobs/10th-pass-government-jobs/",
         "qualification": "10th",
-        "salary": "₹23780",
-        "age_limit": "",
+        "salary": "₹15000",
+        "age_limit": "18-35",
         "vacancy": "10",
         "last_date": "29/12/2026"
     },
@@ -207,7 +216,7 @@
         "last_date": "21/12/2026"
     },
     {
-        "title": "12TH (33,045 posts)",
+        "title": "12TH (31,937 posts)",
         "apply_link": "https://www.freejobalert.com/search-jobs/12th-pass-government-jobs/",
         "qualification": "10th",
         "salary": "₹20000",
@@ -216,10 +225,10 @@
         "last_date": "29/12/2026"
     },
     {
-        "title": "Diploma (18,502 posts)",
+        "title": "Diploma (17,394 posts)",
         "apply_link": "https://www.freejobalert.com/search-jobs/diploma-government-jobs/",
         "qualification": "10th",
-        "salary": "₹28700",
+        "salary": "₹45000",
         "age_limit": "",
         "vacancy": "2026",
         "last_date": "30/12/2026"
@@ -237,26 +246,8 @@
         "title": "B.Tech/B.E (15,742 posts)",
         "apply_link": "https://www.freejobalert.com/search-jobs/btech-be-government-jobs/",
         "qualification": "10th",
-        "salary": "₹56100",
+        "salary": "₹45000",
         "age_limit": "",
-        "vacancy": "2026",
-        "last_date": "30/12/2026"
-    },
-    {
-        "title": "B.com (3,028 posts)",
-        "apply_link": "https://www.freejobalert.com/search-jobs/bcom-government-jobs/",
-        "qualification": "10th",
-        "salary": "₹10703",
-        "age_limit": "",
-        "vacancy": "2026",
-        "last_date": "22/12/2026"
-    },
-    {
-        "title": "Any Graduate (15,414 posts)",
-        "apply_link": "https://www.freejobalert.com/search-jobs/any-graduate-government-jobs/",
-        "qualification": "10th",
-        "salary": "₹15600",
-        "age_limit": "21-40",
         "vacancy": "2026",
         "last_date": "30/12/2026"
     }
