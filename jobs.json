@@ -36,7 +36,7 @@
         "last_date": ""
     },
     {
-        "title": "118New jobs1,018 posts · last 24 hrs",
+        "title": "87New jobs7,880 posts · last 24 hrs",
         "apply_link": "https://www.freejobalert.com/new-updates/",
         "qualification": "10th",
         "salary": "",
@@ -45,7 +45,7 @@
         "last_date": "31/12/2026"
     },
     {
-        "title": "671Closing this week12,349 posts",
+        "title": "681Closing this week12,545 posts",
         "apply_link": "https://www.freejobalert.com/last-date-reminder/",
         "qualification": "10th",
         "salary": "",
@@ -180,6 +180,15 @@
         "last_date": "03/11/0009"
     },
     {
+        "title": "HSSC 10,983 Group C and TGT Online Form 2027",
+        "apply_link": "https://www.freejobalert.com/articles/hssc-group-c-posts-cet-phase-ii-recruitment-2027-3095731",
+        "qualification": "10th",
+        "salary": "",
+        "age_limit": "",
+        "vacancy": "10",
+        "last_date": ""
+    },
+    {
         "title": "UP Police Constable Online Form 2026 (2954 Vacancy)",
         "apply_link": "https://www.freejobalert.com/articles/up-police-constable-recruitment-2026-3089359",
         "qualification": "10th",
@@ -198,66 +207,57 @@
         "last_date": ""
     },
     {
-        "title": "RRC Western Railway Apprentice Online Form 2026 (6473 Vacancy)",
-        "apply_link": "https://www.freejobalert.com/articles/rrc-western-railway-apprentice-recruitment-2026-3093774",
-        "qualification": "10th",
-        "salary": "₹18000",
-        "age_limit": "",
-        "vacancy": "6",
-        "last_date": "01/04/2026"
-    },
-    {
-        "title": "RRC ER Various Posts Online Form 2026 (3304 Vacancy)",
-        "apply_link": "https://www.freejobalert.com/articles/rrc-er-recruitment-2026-fitter-electrician-carpenter-3090654",
-        "qualification": "10th",
-        "salary": "",
-        "age_limit": "",
-        "vacancy": "3304",
-        "last_date": ""
-    },
-    {
-        "title": "10TH (61,494 posts)",
+        "title": "10TH (61,779 posts)",
         "apply_link": "https://www.freejobalert.com/search-jobs/10th-pass-government-jobs/",
         "qualification": "10th",
-        "salary": "₹8500",
+        "salary": "₹31100",
         "age_limit": "",
         "vacancy": "10",
         "last_date": "31/12/2026"
     },
     {
-        "title": "8TH (543 posts)",
+        "title": "8TH (598 posts)",
         "apply_link": "https://www.freejobalert.com/search-jobs/8th-pass-government-jobs/",
         "qualification": "10th",
-        "salary": "₹8500",
+        "salary": "₹15500",
         "age_limit": "",
         "vacancy": "2027",
-        "last_date": "21/12/2026"
+        "last_date": "22/12/2026"
     },
     {
-        "title": "12TH (31,809 posts)",
+        "title": "12TH (42,868 posts)",
         "apply_link": "https://www.freejobalert.com/search-jobs/12th-pass-government-jobs/",
         "qualification": "10th",
-        "salary": "₹24260",
+        "salary": "₹33600",
         "age_limit": "",
         "vacancy": "2027",
-        "last_date": "30/12/2026"
+        "last_date": "31/12/2026"
     },
     {
-        "title": "Diploma (16,861 posts)",
+        "title": "Diploma (27,977 posts)",
         "apply_link": "https://www.freejobalert.com/search-jobs/diploma-government-jobs/",
         "qualification": "10th",
-        "salary": "₹24260",
+        "salary": "₹56100",
         "age_limit": "",
         "vacancy": "2027",
         "last_date": "01/01/2027"
     },
     {
-        "title": "ITI (20,958 posts)",
+        "title": "ITI (31,997 posts)",
         "apply_link": "https://www.freejobalert.com/search-jobs/iti-government-jobs/",
         "qualification": "10th",
-        "salary": "₹10000",
-        "age_limit": "18-35",
+        "salary": "₹19900",
+        "age_limit": "18-40",
         "vacancy": "2027",
-        "last_date": "29/12/2026"
+        "last_date": "30/12/2026"
+    },
+    {
+        "title": "B.Tech/B.E (13,881 posts)",
+        "apply_link": "https://www.freejobalert.com/search-jobs/btech-be-government-jobs/",
+        "qualification": "10th",
+        "salary": "₹60000",
+        "age_limit": "",
+        "vacancy": "2027",
+        "last_date": "01/01/2027"
     }
 ]
